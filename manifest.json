@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "PureGuard",
+  "version": "1.1.1",
+  "description": "Focus timer and website blocker to boost productivity",
+  "permissions": [
+    "storage",
+    "alarms",
+    "declarativeNetRequest",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "PureGuard"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": []
+  }
+}

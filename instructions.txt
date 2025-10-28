@@ -1,0 +1,61 @@
+Project: PureGuard — Chrome Extension MVP with React, Tailwind CSS, and React Icons
+
+Description:
+Build a Chrome extension named "PureGuard" using Manifest V3 that helps users stay focused by blocking distracting websites and providing a fully customizable Pomodoro-style focus timer. The extension’s popup UI and blocked page should be built with React and styled using Tailwind CSS, featuring a clean, modern, and professional design. Use React Icons and Heroicons for all icons to ensure a consistent and polished look.
+
+Features:
+1. Website Blocking:
+   - Users can add/remove websites to a blocklist.
+   - When the focus timer is active, navigation to blocked websites is prevented.
+   - Instead of loading the blocked site, a custom React-based “Blocked” page is shown with a friendly message encouraging focus.
+   - When break time finishes, the extension automatically closes any already open tabs of blocked websites and opens the blocked page instead.
+
+2. Customizable Focus Timer:
+   - Users can set any focus duration they want (in minutes).
+   - Include a button for “Unlimited Time” mode that blocks sites indefinitely until manually stopped.
+   - Users can start, pause, reset, and stop the timer from the popup.
+   - Timer countdown and status displayed clearly.
+   - Display the current mode text below the timer countdown: “Focus Time” during focus sessions and “Break Time” during breaks.
+   - The “Break Time” text should be large and include a subtle animation (e.g., pulsing or color change) to visually indicate the break period.
+   - Default timer values should follow the Pomodoro technique (25 minutes focus, 5 minutes break).
+
+3. Popup UI:
+   - Built with React and styled with Tailwind CSS.
+   - Responsive, clean layout with intuitive controls for timer and blocklist management.
+   - Input field to add websites to blocklist and list of blocked sites with remove buttons.
+   - Quick-add buttons for popular social media sites (e.g., Facebook, Instagram, Twitter, TikTok, YouTube) to simplify adding them to the blocklist.
+   - Use React Icons and Heroicons for all UI icons (buttons, status indicators, etc.) to ensure a consistent and professional look.
+
+4. Blocked Page:
+   - React component styled with Tailwind CSS.
+   - Displays a friendly message like “This site is blocked to help you stay focused.”
+   - Includes a button to return to the previous page or close the tab.
+   - Includes a simple, lightweight mini-game (e.g., a quick memory game, a simple puzzle, or a calming clicker game) to help users relax and refocus during breaks.
+   - The game should be easy to play, visually minimalistic, and not distracting.
+   - Use React Icons and Heroicons for any icons on this page.
+
+5. Storage:
+   - Use chrome.storage API to save blocklist, timer settings, and timer state persistently.
+
+6. Background Service Worker:
+   - Handles website blocking using chrome.declarativeNetRequest API.
+   - Manages timer state and alarms using chrome.alarms API.
+   - Implements logic to detect when break time finishes and automatically closes any open tabs of blocked websites, replacing them with the blocked page.
+
+Technical Requirements:
+- Use Manifest V3 for the extension manifest.
+- Use React with Tailwind CSS for popup and blocked page UI.
+- Use React Icons and Heroicons for all icons.
+- Bundle React app using Webpack or Vite into static files for the extension.
+- Use chrome.storage for persistent data.
+- Use chrome.declarativeNetRequest for blocking websites.
+- Use chrome.alarms for timer functionality.
+- Code should be modular, well-commented, and optimized.
+
+Deliverables:
+- manifest.json
+- background service worker script
+- React app source code for popup and blocked page with Tailwind CSS and icons
+- Instructions on how to build and load the extension in Chrome
+
+Please generate all necessary files with complete, production-ready code, ready to be built and loaded as an unpacked extension in Chrome.
